@@ -44,7 +44,7 @@ See the [changelog](CHANGELOG.md) for the full release details.
 ### Known issues
 
 - Brera gauge backgrounds remain black, and the custom interior lacks gauge/door animations. Novitec bumper choices have no corresponding stock geometry.
-- Vinyl masks are currently limited to the PG bus, truck box sides and Yaris. Truck vinyls require custom normal paint.
+- Vinyl masks are currently limited to the PG bus, truck box sides and Yaris. Vinyls require custom normal paint.
 - Bus/truck vinyl faces may appear only after a second launch; their livery-editor cameras remain too close.
 - Traffic interiors retain their original low detail; some lower-LOD Punto/C32 driver-suppression limitations remain.
 - Replacement engine audio uses shared/placeholder sounds rather than vehicle-specific banks.
