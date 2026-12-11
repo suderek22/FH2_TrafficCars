@@ -49,7 +49,6 @@ See the [changelog](CHANGELOG.md) for the full release details.
 - Traffic interiors retain their original low detail; some lower-LOD Punto/C32 driver-suppression limitations remain.
 - Replacement engine audio uses shared/placeholder sounds rather than vehicle-specific banks.
 - Extreme PG suspension lowering can cause clipping or handling issues.
-- The final cockpit-wiper additions and Yaris paint/vinyl support still need in-game visual testing.
 
 ## Updates
 
