@@ -1,0 +1,97 @@
+#include "TrafficCarsBuild.h"
+#include "resource.h"
+
+IDR_PG_LOGO RCDATA "assets\\Manu_Logo_PG.swatchbin"
+IDR_PG_LOGO_LARGE RCDATA "assets\\L_Manu_Logo_PG.swatchbin"
+#ifdef TRAFFICCARS_LOCATOR_TEST
+#define COCKPIT_RESOURCE(id, car, path, asset) id RCDATA asset
+#include "TrafficCockpitResources.inc"
+#undef COCKPIT_RESOURCE
+IDR_PG_BUS_LOCATORS RCDATA "assets\\PG_Bus_14_Locators.xml"
+IDR_PG_TRUCK_LOCATORS RCDATA "assets\\PG_BoxTruck_14_Locators.xml"
+IDR_PG_PLATE_TEXTURE RCDATA "assets\\FH2MODS_TrafficLicensePlate.swatchbin"
+IDR_PG_BUS_PLATES RCDATA "assets\\PG_Bus_14_LicensePlates.modelbin"
+IDR_PG_TRUCK_PLATES RCDATA "assets\\PG_BoxTruck_14_LicensePlates.modelbin"
+#ifdef TRAFFICCARS_UPGRADE_PREVIEW
+IDR_PG_BUS_SCENE RCDATA "assets\\PG_Bus_14_wing_preview.carbin"
+IDR_PG_BUS_BASE_SCENE RCDATA "assets\\PG_Bus_14_no_driver.carbin"
+IDR_PG_BUS_WING_MODEL RCDATA "assets\\PG_Bus_14_ChargerWing.modelbin"
+#else
+IDR_PG_BUS_SCENE RCDATA "assets\\PG_Bus_14_no_driver.carbin"
+#endif
+IDR_PG_TRUCK_SCENE RCDATA "assets\\PG_BoxTruck_14_no_driver.carbin"
+IDR_PG_BUS_COCKPIT RCDATA "assets\\PG_Bus_14_InteriorCockpit.modelbin"
+IDR_PG_TRUCK_COCKPIT RCDATA "assets\\PG_BoxTruck_14_InteriorCockpit.modelbin"
+#endif
+#ifdef TRAFFICCARS_LIVERY_PROBE
+IDR_PG_BUS_PAINT_PROBE RCDATA "assets\\PG_Bus_14_PaintProbe.modelbin"
+#endif
+#ifdef TRAFFICCARS_BUS_LIVERY_PREVIEW
+IDR_PG_BUS_LIVERY_FRONT RCDATA "assets\\PG_Bus_14_LiveryFront.swatchbin"
+IDR_PG_BUS_LIVERY_BACK RCDATA "assets\\PG_Bus_14_LiveryBack.swatchbin"
+IDR_PG_BUS_LIVERY_TOP RCDATA "assets\\PG_Bus_14_LiveryTop.swatchbin"
+IDR_PG_BUS_LIVERY_LEFT RCDATA "assets\\PG_Bus_14_LiveryLeft.swatchbin"
+IDR_PG_BUS_LIVERY_RIGHT RCDATA "assets\\PG_Bus_14_LiveryRight.swatchbin"
+IDR_PG_BUS_LIVERY_XML RCDATA "assets\\PG_Bus_14_LiveryMasks.xml"
+#endif
+#ifdef TRAFFICCARS_TRUCK_LIVERY_PREVIEW
+IDR_PG_TRUCK_PAINT_PROBE RCDATA "assets\\PG_BoxTruck_14_PaintProbe.modelbin"
+IDR_PG_TRUCK_LIVERY_LEFT RCDATA "assets\\PG_BoxTruck_14_LiveryLeft.swatchbin"
+IDR_PG_TRUCK_LIVERY_RIGHT RCDATA "assets\\PG_BoxTruck_14_LiveryRight.swatchbin"
+IDR_PG_TRUCK_LIVERY_XML RCDATA "assets\\PG_BoxTruck_14_LiveryMasks.xml"
+#endif
+#ifdef TRAFFICCARS_TRAFFIC_PLATES_PREVIEW
+IDR_PLATE_ALF_155 RCDATA "assets\\ALF_155_92_LicensePlates.modelbin"
+IDR_PLATE_ALF_BRERA RCDATA "assets\\ALF_BreraTi_09_LicensePlates.modelbin"
+IDR_PLATE_AUD_S4 RCDATA "assets\\AUD_S4_04_LicensePlates.modelbin"
+IDR_PLATE_FIA_PUNTO RCDATA "assets\\FIA_PuntoEvoSport_10_LicensePlates.modelbin"
+IDR_PLATE_FOR_FIESTA RCDATA "assets\\FOR_Fiesta_09_LicensePlates.modelbin"
+IDR_PLATE_FOR_KA RCDATA "assets\\FOR_Ka_11_LicensePlates.modelbin"
+IDR_PLATE_FOR_TRANSIT RCDATA "assets\\FOR_Transit_11_LicensePlates.modelbin"
+IDR_PLATE_KIA_CEED RCDATA "assets\\KIA_Ceed_11_LicensePlates.modelbin"
+IDR_PLATE_MER_A200 RCDATA "assets\\MER_A200Turbo_09_LicensePlates.modelbin"
+IDR_PLATE_SUB_LEGACY RCDATA "assets\\SUB_LegacyB4GT_05_LicensePlates.modelbin"
+IDR_PLATE_VW_FOX RCDATA "assets\\VW_Fox_11_LicensePlates.modelbin"
+IDR_PLATE_US_TEXTURE RCDATA "assets\\FH2MODS_TrafficLicensePlateUS.swatchbin"
+IDR_PLATE_US_MATERIAL RCDATA "assets\\FH2MODS_TrafficLicensePlateUS.materialbin"
+IDR_PLATE_MER_C32 RCDATA "assets\\MER_C32AMG_04_LicensePlates.modelbin"
+IDR_PLATE_TOY_YARIS RCDATA "assets\\TOY_YarisS_08_LicensePlates.modelbin"
+IDR_PLATE_VW_BORA RCDATA "assets\\VW_BoraVR6_03_LicensePlates.modelbin"
+IDR_PLATE_VW_GTI RCDATA "assets\\VW_GTIVR6_98_LicensePlates.modelbin"
+#endif
+#ifdef TRAFFICCARS_TRAFFIC_COCKPITS_PREVIEW
+#define YARIS_PAINT_RESOURCE(id, path, asset) id RCDATA asset
+#define YARIS_MASK_RESOURCE(id, path, asset) id RCDATA asset
+#include "YarisLiveryResources.inc"
+#undef YARIS_MASK_RESOURCE
+#undef YARIS_PAINT_RESOURCE
+IDR_YARIS_LIVERY_XML RCDATA "assets\\TOY_YarisS_08_LiveryMasks.xml"
+IDR_BRERA_HD_SCENE RCDATA "assets\\ALF_BreraTi_09_hd.carbin"
+IDR_BRERA_MIRRORS RCDATA "assets\\ALF_BreraTi_09_Mirrors.modelbin"
+IDR_BRERA_LOWER_CABIN RCDATA "assets\\ALF_BreraTi_09_LowerCabin.modelbin"
+IDR_BRERA_LOWER_COCKPIT RCDATA "assets\\ALF_BreraTi_09_LowerCockpit.modelbin"
+IDR_BRERA_LOWER_WHEEL RCDATA "assets\\ALF_BreraTi_09_LowerWheel.modelbin"
+#define BRERA_RESOURCE(id, path, asset) id RCDATA asset
+#include "BreraInteriorResources.inc"
+#undef BRERA_RESOURCE
+IDR_SCENE_ALF_155 RCDATA "assets\\ALF_155_92_cockpit.carbin"
+IDR_SCENE_ALF_BRERA RCDATA "assets\\ALF_BreraTi_09_mirrorfix.carbin"
+IDR_SCENE_AUD_S4 RCDATA "assets\\AUD_S4_04_cockpit.carbin"
+IDR_SCENE_FIA_PUNTO RCDATA "assets\\FIA_PuntoEvoSport_10_cockpit.carbin"
+IDR_SCENE_FOR_FIESTA RCDATA "assets\\FOR_Fiesta_09_cockpit.carbin"
+IDR_SCENE_FOR_KA RCDATA "assets\\FOR_Ka_11_cockpit.carbin"
+IDR_SCENE_FOR_TRANSIT RCDATA "assets\\FOR_Transit_11_cockpit.carbin"
+IDR_SCENE_KIA_CEED RCDATA "assets\\KIA_Ceed_11_cockpit.carbin"
+IDR_SCENE_MER_A200 RCDATA "assets\\MER_A200Turbo_09_cockpit.carbin"
+IDR_SCENE_MER_C32 RCDATA "assets\\MER_C32AMG_04_cockpit.carbin"
+IDR_SCENE_SUB_LEGACY RCDATA "assets\\SUB_LegacyB4GT_05_cockpit.carbin"
+IDR_SCENE_TOY_YARIS RCDATA "assets\\TOY_YarisS_08_cockpit.carbin"
+IDR_SCENE_VW_BORA RCDATA "assets\\VW_BoraVR6_03_cockpit.carbin"
+IDR_SCENE_VW_FOX RCDATA "assets\\VW_Fox_11_cockpit.carbin"
+IDR_SCENE_VW_GTI RCDATA "assets\\VW_GTIVR6_98_cockpit.carbin"
+IDR_CABIN_ALF_BRERA RCDATA "assets\\ALF_BreraTi_09_InteriorCockpit.modelbin"
+IDR_CABIN_AUD_S4 RCDATA "assets\\AUD_S4_04_InteriorCockpit.modelbin"
+IDR_CABIN_FIA_PUNTO RCDATA "assets\\FIA_PuntoEvoSport_10_InteriorCockpit.modelbin"
+IDR_CABIN_MER_C32 RCDATA "assets\\MER_C32AMG_04_InteriorCockpit.modelbin"
+IDR_CABIN_VW_GTI RCDATA "assets\\VW_GTIVR6_98_InteriorCockpit.modelbin"
+#endif
