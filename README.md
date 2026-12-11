@@ -3,6 +3,9 @@
 
 # TrafficCars v2.0.0
 
+<img width="480" height="270" alt="Zrzut ekranu 2026-12-10 195315" src="https://github.com/user-attachments/assets/161da13d-9393-4e95-aa6b-97f79611141b" />
+
+
 A mod for Forza Horizon 2 (Azimuth 1.0.0.64) that empties the game database's `TrafficCars` table, so traffic cars are no longer treated as a separate and can be bought from autoshow.
 
 The original database is not touched. The game reads the database once at startup, so restart the game after installing or removing the mod.
