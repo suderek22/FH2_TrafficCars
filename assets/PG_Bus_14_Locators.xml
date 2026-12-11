@@ -1,0 +1,91 @@
+
+<CarLocators Version="2">
+  <Locator Version="3">
+    <GUID value="5150916d-953b-4d57-bdb3-88c2c6e7649c"/>
+    <SrcGUID value="5150916d-953b-4d57-bdb3-88c2c6e7649c"/>
+    <Name value="carLocator_bumperF"/>
+    <SceneTransform value._11="1.000000" value._12="0.000000" value._13="0.000000" value._14="0.000000" value._21="0.000000" value._22="1.000000" value._23="0.000000" value._24="0.000000" value._31="0.000000" value._32="0.000000" value._33="1.000000" value._34="0.000000" value._41="0.000000" value._42="0.400000" value._43="5.400000" value._44="1.000000"/>
+    <AttachToBone BoneName="<root>" Snap="0"/>
+    <UpgradeInfo IsUpgradable="1" PartType="CarBody" UpgradeLevel="4294967295" PartId="-1" ParentUpgradeId="-1"/>
+  </Locator>
+  <Locator Version="3">
+    <GUID value="f6f3a36c-b313-4257-8f7b-0f40f8adf892"/>
+    <SrcGUID value="f6f3a36c-b313-4257-8f7b-0f40f8adf892"/>
+    <Name value="carLocator_bumperR"/>
+    <SceneTransform value._11="-1.000000" value._12="0.000000" value._13="0.000000" value._14="0.000000" value._21="0.000000" value._22="1.000000" value._23="0.000000" value._24="0.000000" value._31="0.000000" value._32="0.000000" value._33="-1.000000" value._34="0.000000" value._41="0.000000" value._42="0.300000" value._43="-6.650000" value._44="1.000000"/>
+    <AttachToBone BoneName="<root>" Snap="0"/>
+    <UpgradeInfo IsUpgradable="1" PartType="CarBody" UpgradeLevel="4294967295" PartId="-1" ParentUpgradeId="-1"/>
+  </Locator>
+  <Locator Version="3">
+    <GUID value="533329f7-828f-4b39-9a40-e98419652e57"/>
+    <SrcGUID value="533329f7-828f-4b39-9a40-e98419652e57"/>
+    <Name value="carLocator_headlightL"/>
+    <SceneTransform value._11="1.000000" value._12="0.000000" value._13="0.000000" value._14="0.000000" value._21="0.000000" value._22="1.000000" value._23="0.000000" value._24="0.000000" value._31="0.000000" value._32="0.000000" value._33="1.000000" value._34="0.000000" value._41="-1.000000" value._42="0.800000" value._43="5.360000" value._44="1.000000"/>
+    <AttachToBone BoneName="<root>" Snap="0"/>
+    <UpgradeInfo IsUpgradable="1" PartType="CarBody" UpgradeLevel="4294967295" PartId="-1" ParentUpgradeId="-1"/>
+  </Locator>
+  <Locator Version="3">
+    <GUID value="14b2c98f-1751-4209-8d76-1ed50efa2889"/>
+    <SrcGUID value="14b2c98f-1751-4209-8d76-1ed50efa2889"/>
+    <Name value="carLocator_headlightR"/>
+    <SceneTransform value._11="1.000000" value._12="0.000000" value._13="0.000000" value._14="0.000000" value._21="0.000000" value._22="1.000000" value._23="0.000000" value._24="0.000000" value._31="0.000000" value._32="0.000000" value._33="1.000000" value._34="0.000000" value._41="1.000000" value._42="0.800000" value._43="5.360000" value._44="1.000000"/>
+    <AttachToBone BoneName="<root>" Snap="0"/>
+    <UpgradeInfo IsUpgradable="1" PartType="CarBody" UpgradeLevel="4294967295" PartId="-1" ParentUpgradeId="-1"/>
+  </Locator>
+  <Locator Version="3">
+    <GUID value="8c1acc3c-9b76-4dba-a87d-d9b037535c72"/>
+    <SrcGUID value="8c1acc3c-9b76-4dba-a87d-d9b037535c72"/>
+    <Name value="carLocator_taillightL"/>
+    <SceneTransform value._11="-1.000000" value._12="0.000000" value._13="0.000000" value._14="0.000000" value._21="0.000000" value._22="1.000000" value._23="0.000000" value._24="0.000000" value._31="0.000000" value._32="0.000000" value._33="-1.000000" value._34="0.000000" value._41="-1.100000" value._42="0.780000" value._43="-6.640000" value._44="1.000000"/>
+    <AttachToBone BoneName="<root>" Snap="0"/>
+    <UpgradeInfo IsUpgradable="1" PartType="CarBody" UpgradeLevel="4294967295" PartId="-1" ParentUpgradeId="-1"/>
+  </Locator>
+  <Locator Version="3">
+    <GUID value="037ca44a-864b-4190-b4b6-d55677c76d63"/>
+    <SrcGUID value="037ca44a-864b-4190-b4b6-d55677c76d63"/>
+    <Name value="carLocator_taillightR"/>
+    <SceneTransform value._11="-1.000000" value._12="0.000000" value._13="0.000000" value._14="0.000000" value._21="0.000000" value._22="1.000000" value._23="0.000000" value._24="0.000000" value._31="0.000000" value._32="0.000000" value._33="-1.000000" value._34="0.000000" value._41="1.100000" value._42="0.780000" value._43="-6.640000" value._44="1.000000"/>
+    <AttachToBone BoneName="<root>" Snap="0"/>
+    <UpgradeInfo IsUpgradable="1" PartType="CarBody" UpgradeLevel="4294967295" PartId="-1" ParentUpgradeId="-1"/>
+  </Locator>
+  <Locator Version="3">
+    <GUID value="4e44d791-39cf-4497-bd41-004cbd74a085"/>
+    <SrcGUID value="4e44d791-39cf-4497-bd41-004cbd74a085"/>
+    <Name value="carLocator_dashboard"/>
+    <SceneTransform value._11="-1.000000" value._12="0.000000" value._13="0.000000" value._14="0.000000" value._21="0.000000" value._22="1.000000" value._23="0.000000" value._24="0.000000" value._31="0.000000" value._32="0.000000" value._33="-1.000000" value._34="0.000000" value._41="-0.640000" value._42="1.450000" value._43="5.150000" value._44="1.000000"/>
+    <AttachToBone BoneName="<root>" Snap="0"/>
+    <UpgradeInfo IsUpgradable="1" PartType="CarBody" UpgradeLevel="4294967295" PartId="-1" ParentUpgradeId="-1"/>
+  </Locator>
+  <Locator Version="3">
+    <GUID value="d2130bc0-0fc3-43d0-a491-bcb70e689572"/>
+    <SrcGUID value="d2130bc0-0fc3-43d0-a491-bcb70e689572"/>
+    <Name value="carLocator_steeringWheel"/>
+    <SceneTransform value._11="-1.000000" value._12="0.000000" value._13="0.000000" value._14="0.000000" value._21="0.000000" value._22="1.000000" value._23="0.000000" value._24="0.000000" value._31="0.000000" value._32="0.000000" value._33="-1.000000" value._34="0.000000" value._41="-0.640000" value._42="1.400000" value._43="4.850000" value._44="1.000000"/>
+    <AttachToBone BoneName="<root>" Snap="0"/>
+    <UpgradeInfo IsUpgradable="1" PartType="CarBody" UpgradeLevel="4294967295" PartId="-1" ParentUpgradeId="-1"/>
+  </Locator>
+  <Locator Version="3">
+    <GUID value="e3b18f88-11eb-4da1-9632-128140d93856"/>
+    <SrcGUID value="e3b18f88-11eb-4da1-9632-128140d93856"/>
+    <Name value="carLocator_wheelLF"/>
+    <SceneTransform value._11="0.000000" value._12="0.000000" value._13="1.000000" value._14="0.000000" value._21="0.000000" value._22="1.000000" value._23="0.000000" value._24="0.000000" value._31="-1.000000" value._32="0.000000" value._33="0.000000" value._34="0.000000" value._41="-1.260000" value._42="0.400000" value._43="3.910000" value._44="1.000000"/>
+    <AttachToBone BoneName="<root>" Snap="0"/>
+    <UpgradeInfo IsUpgradable="1" PartType="CarBody" UpgradeLevel="4294967295" PartId="-1" ParentUpgradeId="-1"/>
+  </Locator>
+  <Locator Version="3">
+    <GUID value="0b0e12ce-821a-4541-9835-d69a6592b30c"/>
+    <SrcGUID value="0b0e12ce-821a-4541-9835-d69a6592b30c"/>
+    <Name value="carLocator_wheelRF"/>
+    <SceneTransform value._11="0.000000" value._12="0.000000" value._13="-1.000000" value._14="0.000000" value._21="0.000000" value._22="1.000000" value._23="0.000000" value._24="0.000000" value._31="1.000000" value._32="0.000000" value._33="0.000000" value._34="0.000000" value._41="1.260000" value._42="0.400000" value._43="3.910000" value._44="1.000000"/>
+    <AttachToBone BoneName="<root>" Snap="0"/>
+    <UpgradeInfo IsUpgradable="1" PartType="CarBody" UpgradeLevel="4294967295" PartId="-1" ParentUpgradeId="-1"/>
+  </Locator>
+  <Locator Version="3">
+    <GUID value="85d1de26-897a-43f1-9ad7-a91dce2c0adf"/>
+    <SrcGUID value="85d1de26-897a-43f1-9ad7-a91dce2c0adf"/>
+    <Name value="carLocator_seatCamLF"/>
+    <SceneTransform value._11="1.000000" value._12="0.000000" value._13="0.000000" value._14="0.000000" value._21="0.000000" value._22="1.000000" value._23="0.000000" value._24="0.000000" value._31="0.000000" value._32="0.000000" value._33="1.000000" value._34="0.000000" value._41="-0.640000" value._42="1.780000" value._43="4.250000" value._44="1.000000"/>
+    <AttachToBone BoneName="<root>" Snap="0"/>
+    <UpgradeInfo IsUpgradable="1" PartType="CarBody" UpgradeLevel="4294967295" PartId="-1" ParentUpgradeId="-1"/>
+  </Locator>
+</CarLocators>

@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<LiveryMasks>
+  <Front valid="true" xorigin="402.000000" yorigin="287.000000" top="257.000000" bottom="317.000000" left="296.000000" right="508.000000" xAxis="-x" yAxis="+y" xScale="1" yScale="1" rotation="0" />
+  <Back valid="true" xorigin="148.000000" yorigin="383.000000" top="260.000000" bottom="506.000000" left="47.000000" right="249.000000" xAxis="+x" yAxis="+y" xScale="1" yScale="1" rotation="0" />
+  <Top valid="true" xorigin="58.500000" yorigin="-153.000000" top="-265.000000" bottom="-41.000000" left="-393.000000" right="510.000000" xAxis="-z" yAxis="+x" xScale="1" yScale="1" rotation="0" />
+  <Left valid="true" xorigin="59.500000" yorigin="-380.500000" top="-511.000000" bottom="-250.000000" left="-392.000000" right="511.000000" xAxis="-z" yAxis="+y" xScale="1" yScale="1" rotation="0" />
+  <Right valid="true" xorigin="58.000000" yorigin="108.000000" top="-44.000000" bottom="260.000000" left="-392.000000" right="508.000000" xAxis="-z" yAxis="-y" xScale="1" yScale="1" rotation="180" />
+  <Wing valid="false" />
+</LiveryMasks>
